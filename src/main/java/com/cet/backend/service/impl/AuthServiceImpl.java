@@ -21,7 +21,7 @@ public class AuthServiceImpl implements AuthService {
         }
 
         User user = User.builder()
-                .fullName(request.getFullName())
+                .fullname(request.getFullname())
                 .email(request.getEmail())
                 .phone(request.getPhone())
                 .password(request.getPassword()) // Encrypt later using BCrypt
